@@ -1,0 +1,44 @@
+{
+  "localizedNames" : {
+    "ja" : "",
+    "fr" : "",
+    "es" : "",
+    "ru" : "",
+    "it" : "",
+    "zh" : "",
+    "de" : "",
+    "en" : "",
+    "pt" : ""
+  },
+  "remoteResource" : {
+    "autoUpdateInterval" : null,
+    "url" : "https:\/\/github.com\/leoqyellow\/tzc_scripting\/tree\/main\/scripting\/tzc-readonly-widget",
+    "hash" : "a83b56b1c4acb98f108b508e1a2e9cb6"
+  },
+  "description" : null,
+  "version" : "1.0.0",
+  "color" : "rgba(143, 168, 149,1)",
+  "entry" : "index.tsx",
+  "name" : "tzc-serv1",
+  "intentInputTypes" : [
+
+  ],
+  "contributors" : [
+
+  ],
+  "localizedDescriptions" : {
+    "es" : "",
+    "zh" : "",
+    "en" : "",
+    "it" : "",
+    "pt" : "",
+    "fr" : "",
+    "de" : "",
+    "ja" : "",
+    "ru" : ""
+  },
+  "iconImage" : null,
+  "icon" : "square.2.layers.3d.fill",
+  "author" : null,
+  "runInApp" : false
+}
